@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-28T09:36:27 ICT" name="SauceDemo Suite" finished-at="2026-05-28T09:36:48 ICT" duration-ms="21009">
+    <groups>
+    </groups>
+    <test started-at="2026-05-28T09:36:27 ICT" name="Automation Test" finished-at="2026-05-28T09:36:48 ICT" duration-ms="21009">
+      <class name="com.juaracoding.rachmanperayoga.InventoryTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.juaracoding.rachmanperayoga.InventoryTest@478190fc]" started-at="2026-05-28T09:36:31 ICT" name="setUp" finished-at="2026-05-28T09:36:31 ICT" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddToCart_TC_INV_003()[pri:1, instance:com.juaracoding.rachmanperayoga.InventoryTest@478190fc]" started-at="2026-05-28T09:36:31 ICT" name="testAddToCart_TC_INV_003" finished-at="2026-05-28T09:36:35 ICT" duration-ms="4791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddToCart_TC_INV_003 -->
+      </class> <!-- com.juaracoding.rachmanperayoga.InventoryTest -->
+      <class name="com.juaracoding.rachmanperayoga.CheckoutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.juaracoding.rachmanperayoga.CheckoutTest@79e2c065]" started-at="2026-05-28T09:36:35 ICT" name="setUp" finished-at="2026-05-28T09:36:35 ICT" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCheckoutNegatifFormKosong()[pri:1, instance:com.juaracoding.rachmanperayoga.CheckoutTest@79e2c065]" started-at="2026-05-28T09:36:35 ICT" name="testCheckoutNegatifFormKosong" finished-at="2026-05-28T09:36:37 ICT" duration-ms="1590" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutNegatifFormKosong -->
+        <test-method signature="testCheckoutPositifSampaiSelesai()[pri:2, instance:com.juaracoding.rachmanperayoga.CheckoutTest@79e2c065]" started-at="2026-05-28T09:36:37 ICT" name="testCheckoutPositifSampaiSelesai" finished-at="2026-05-28T09:36:48 ICT" duration-ms="11219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutPositifSampaiSelesai -->
+      </class> <!-- com.juaracoding.rachmanperayoga.CheckoutTest -->
+      <class name="com.juaracoding.rachmanperayoga.LoginTest">
+        <test-method is-config="true" signature="setupSuite()[pri:0, instance:com.juaracoding.rachmanperayoga.LoginTest@5158b42f]" started-at="2026-05-28T09:36:24 ICT" name="setupSuite" finished-at="2026-05-28T09:36:27 ICT" duration-ms="3247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupSuite -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.juaracoding.rachmanperayoga.LoginTest@5158b42f]" started-at="2026-05-28T09:36:27 ICT" name="setUp" finished-at="2026-05-28T09:36:28 ICT" duration-ms="1227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginNegatif()[pri:1, instance:com.juaracoding.rachmanperayoga.LoginTest@5158b42f]" started-at="2026-05-28T09:36:29 ICT" name="testLoginNegatif" finished-at="2026-05-28T09:36:29 ICT" duration-ms="992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginNegatif -->
+        <test-method signature="testLoginPositif()[pri:2, instance:com.juaracoding.rachmanperayoga.LoginTest@5158b42f]" started-at="2026-05-28T09:36:30 ICT" name="testLoginPositif" finished-at="2026-05-28T09:36:31 ICT" duration-ms="1062" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginPositif -->
+        <test-method is-config="true" signature="tearDownSuite()[pri:0, instance:com.juaracoding.rachmanperayoga.LoginTest@5158b42f]" started-at="2026-05-28T09:36:48 ICT" name="tearDownSuite" finished-at="2026-05-28T09:36:48 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownSuite -->
+      </class> <!-- com.juaracoding.rachmanperayoga.LoginTest -->
+    </test> <!-- Automation Test -->
+  </suite> <!-- SauceDemo Suite -->
+</testng-results>

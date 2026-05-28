@@ -1,0 +1,4 @@
+com\juaracoding\rachmanperayoga\pages\LoginPage.class
+com\juaracoding\rachmanperayoga\pages\CheckoutPage.class
+com\juaracoding\rachmanperayoga\drivers\DriverSingleton.class
+com\juaracoding\rachmanperayoga\pages\Inventory.class
